@@ -12,4 +12,7 @@ public enum ErrorCode {
     //USER ERRORS
     USER_NOT_FOUND,
     USER_ALREADY_EXISTS,
+
+    //BOOK ERRORS
+    BOOK_NOT_FOUND,
 }
